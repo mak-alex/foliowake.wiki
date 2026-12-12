@@ -48,6 +48,8 @@ Tested with FB2, CBZ, and CBR exports. Polka 0.1.22 and `flib-py` imported title
 
 ## Find a book
 
+In Android builds from `main`, search shows **On device** results first, followed by **On server** and **OPDS**. Exact matches rank above approximate matches within a group. You can search with the start of a word, and on-device results stay visible if the connection drops. [Search improvements](https://github.com/mak-alex/foliowake/issues/53)
+
 - Enter a title, author, or series in the library search box.
 - Narrow results by genre, language, format, or source. Check active filters if you get fewer results than expected.
 - Open **Authors & series** to browse more books by an author or volumes in a series.
