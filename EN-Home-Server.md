@@ -1,0 +1,40 @@
+# Home server
+
+[English](EN-Home-Server) · [Русский](Домашний-сервер) · [Қазақша](KK-Home-Server) · [Guide home](EN-Home)
+
+The desktop app can share your home library with a phone or other device on the same local network. It serves books from the profile you opened. When the computer is off, you can still read books saved on your phone or listen with saved audio or an installed voice.
+
+## Start the server and connect a phone
+
+1. On your computer, launch Foliowake with the profile you want to share. Open the Foliowake menu and go to **Settings → Server → Phone access**.
+2. Check that the server is running. If it is stopped, start it there. Note the **Address for phone**. A typical setup uses your computer’s local network address on port 7410.
+3. Join the same network on your phone. In Foliowake for Android, open **Settings → Server → Connect a server**.
+4. Choose **As a device** (**Как устройство**), enter the computer’s address or select the discovered server, and choose **Connect device** (**Подключить устройство**). If the owner sent an invitation, open the invitation link or scan its QR code.
+
+The Android connection dialog in 0.3.1 uses the Russian labels shown in parentheses. The server determines which files and reading data the selected profile can access. Use the public Foliowake release page to download the APK and your home-server address to open your own library.
+
+## Choose a connection mode
+
+| Mode | When to use it |
+| --- | --- |
+| **As a device** (**Как устройство**) | For a profile linked to one phone. Connect on your home network by address or invitation. |
+| **Account** (**Учётная запись**) | For a personal profile you open with a nickname or email address and password. Use the secure address from the owner. |
+| **By token** (**По токену**) | For the library owner on a trusted network. Use the access token in **Phone access** or the owner’s QR code. |
+
+Family accounts use HTTPS on the next port, typically 7411. In the desktop app, expand **Secure family sign-in**. Use **Invite a reader** for a personal account or **Invite a device** for a device profile. You can share the invitation as a link or QR code. To revoke a device’s access, open **Connected devices**.
+
+After signing in to a personal account, open **Settings → Account** to enable two-factor authentication. Add the provided key to your authenticator app, then confirm with a six-digit code. When prompted in the future, use the current code from that app.
+
+Before using HTTPS, confirm the address and server fingerprint with the owner. Keep access tokens, invitations, and authenticator setup keys out of public links and screenshots.
+
+## Open the library in a browser
+
+On the computer running Foliowake, use the local address that the app shows. On another computer on your home network, use the network address from the owner. If asked to sign in, choose the appropriate mode. The local browser port and phone access port depend on how Foliowake was started.
+
+The `foliowake serve` command opens one profile and listens locally by default. To listen on an external address, enable remote access and configure an access token. Use **Phone access** in the desktop app for family invitations, QR codes, and device management. [Open the local browser interface](EN-Installation#browser-on-the-same-computer)
+
+Use home-server access on a trusted local network. To restrict the desktop app to the current computer, stop the phone-access server in settings or launch with `--mobile-listen=`.
+
+## If the phone cannot connect
+
+Check that Foliowake is running, both devices are on the same network, and the server address is current. Guest Wi-Fi can block connections between devices. If the computer has several network interfaces, choose the address on the network your phone is using. Offline books remain available under **On this device**. [Help and FAQ](EN-Help#android-reports-that-the-server-is-unavailable)

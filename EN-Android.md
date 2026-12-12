@@ -1,0 +1,35 @@
+# Using Foliowake on Android
+
+[English](EN-Android) · [Русский](Чтение-на-Android) · [Қазақша](KK-Android) · [Guide home](EN-Home)
+
+The Android app works as a standalone library. Internet access is required for online OPDS catalogs, the initial download of some voices, and update checks on GitHub. Connecting to your home library is optional.
+
+![Foliowake's Android library with the book list, filter controls, and search](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/android-library.webp)
+
+## Add your own books
+
+1. Open **Library**, then open its actions menu.
+2. Select **Choose files**, **Import from Downloads**, or **Find books in a folder**. The import screen also offers a scan of shared internal storage.
+3. Confirm your selection and wait for import to finish. Open **On this device** to find books you can read offline.
+
+The phone scanner looks for FB2, EPUB, MOBI, and ZIP. Foliowake skips duplicate files on a repeated import. Use the system file picker to select individual files. On newer Android versions, scanning **Downloads** or shared storage may require all-files access. You can revoke it in Android settings.
+
+![Selecting EPUB and ZIP files on Android, then opening an imported book](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/android-import.gif)
+
+## Take books on a trip
+
+Connect to your home server and open the books you want on your phone ahead of time. Foliowake saves supported books when you open them and may preload some titles from **Reading**. Check **On this device** and try opening the book in airplane mode. Use that check to confirm the file has been saved.
+
+Bookmarks, notes, shelves, and reading progress work offline. When the server becomes reachable, the app syncs pending changes and uploads supported imports. If the same item changed on two devices, go to **Settings → Server → Compare changes**, then choose which version to keep. Device profiles and personal accounts can have different shelves and progress. [Home-server profiles](EN-Home-Server)
+
+For offline listening, save chapter audio or download a compatible voice before you leave. [Offline narration](EN-Narration#prepare-audio-for-android)
+
+## Update the app
+
+1. Open **Settings → Server → Check for updates**. If an update is already available, the update button may appear in its place.
+2. Read the release notes, select **Update**, and wait for the download.
+3. Confirm installation in Android’s installer. If Android asks for permission, allow Foliowake to install the downloaded APK and retry.
+
+Version 0.3.1 checks your home server first, then looks for the latest public stable GitHub release if the server has no suitable build. GitHub update checks work without a GitHub account. The app offers a build newer than the installed version. An in-place update requires the same application ID and signing certificate. To move to 0.3.1 from a version without GitHub updates, use your home server or install the official APK manually. [Foliowake releases](https://github.com/mak-alex/foliowake/releases) · [Android app signing](https://developer.android.com/studio/publish/app-signing)
+
+If a download stops, check for updates again. If Android reports a signing problem, compare where the installed and downloaded APKs came from. Before uninstalling, make sure your important records have synced or been exported. [Update troubleshooting](EN-Help#android-does-not-offer-an-update)

@@ -1,0 +1,39 @@
+# Reader and formats
+
+[English](EN-Reader) · [Русский](Читалка-и-форматы) · [Қазақша](KK-Reader) · [Guide home](EN-Home)
+
+Select a book in **Library**, then choose **Start reading** or **Continue reading**. Foliowake saves your place automatically. In text books, the saved position follows the text when you change fonts or resize the window.
+
+![The browser reader showing the current passage alongside the book tools](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/reader-web.webp)
+
+## Reader controls
+
+- Open **Contents** to jump to a chapter. If the book has no table of contents, use the available section controls.
+- Use the magnifying glass to find a phrase in the current book. Use the library search box to search by title instead.
+- Open the reading settings to adjust the font, size, spacing, text width, and page or scrolling layout. The high-contrast E-Ink theme reduces visual effects.
+- Use **Book only** on mobile or **Focus mode** on desktop to hide the reading controls. Use the exit control to bring them back. On Android, you can also press system **Back**.
+- Add a bookmark at your current position, or select text to save a quote or make a note. [Collections and notes](EN-Collections)
+
+![Reading an EPUB offline on Android, jumping through the contents, and opening the full-screen reader](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/android-reader.gif)
+
+## Formats in 0.3.1
+
+| Format | What you can use |
+| --- | --- |
+| FB2 and FB2.ZIP | Text, chapters, illustrations, footnotes, and the available table of contents. Connect a ZIP with many books as a source. |
+| EPUB 2 and 3 | Reflowable text, chapters, navigation, and embedded images. Set fonts and margins in the reader. |
+| MOBI, PRC, and AZW | Read the DRM-free Mobipocket content, including the MOBI part of a hybrid file. Standalone KF8/AZW3 and DRM-protected files require a different reader. |
+| TXT and TEXT | UTF-8, UTF-16 LE/BE, and Windows-1251. If characters look wrong, try another encoding in the reader or book details. |
+| PDF | Physical pages, zoom, rotation, and two-page view. Searching and selecting words require a text layer and the appropriate PDF tools. |
+
+**ZIP and INPX** let you import books and connect collections. The reader opens supported books from those sources. Support for CBR and CBZ comic book archives was added after 0.3.1.
+
+## PDF and scanned pages
+
+On desktop, install Poppler so Foliowake can run `pdfinfo`, `pdftoppm`, and `pdftotext`. On Ubuntu, install `poppler-utils`. With Homebrew, install `poppler`. If the commands are installed but Foliowake cannot find them, set the paths in **Settings → PDF tools** or run `foliowake doctor`.
+
+A scanned PDF opens as page images. You can turn pages, zoom in, and bookmark physical pages. Search and selection require a text layer. OCR and PDF outlines are outside the scope of 0.3.1. Which PDF features work on Android depends on the file and access to your home server.
+
+## Listen to a book
+
+For an FB2, EPUB, MOBI, or TXT book, choose **Listen** in the reader. The screen follows the narration and highlights the current phrase. Pause to pick up the text from the same spot. [Set up narration and offline listening](EN-Narration)

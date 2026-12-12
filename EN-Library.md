@@ -1,0 +1,48 @@
+# Library and search
+
+[English](EN-Library) · [Русский](Библиотека-и-поиск) · [Қазақша](KK-Library) · [Guide home](EN-Home)
+
+The top bar opens the main sections. The Foliowake icon opens **Navigation and filters**. Use **Home** to continue where you left off. In **Library**, you can browse **All books**, **Reading**, **To read**, **Finished**, and **Favorites**.
+
+![The browser library with its filter panel, search field, and book details](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/library-web.webp)
+
+## Add a few books
+
+1. Open the **Library** actions and select **Import files**.
+2. Choose files, or drag them into the desktop window. You can add individual books and ZIP archives that contain books.
+3. Select an imported book. On desktop, a click shows the details and a double-click opens the reader. On mobile, open the book details and choose **Start reading** or **Continue reading**.
+
+The file picker and drag-and-drop import copy books into your profile. [Choosing files on Android](EN-Android#add-your-own-books)
+
+## Connect a folder or a large collection
+
+From the sidebar, follow **Sources → Manage sources → Add source**. This area is available to the owner of the desktop or browser library.
+
+| What you have | What to enter |
+| --- | --- |
+| A folder of books | Select **Book folder** and enter its path. Leave **Include subfolders** checked to scan them as well. |
+| A ZIP archive with multiple books | Select **Book folder** and enter the path to the archive or its containing folder. |
+| An INPX index and ZIP archives | Select **ZIP + INPX**, enter the path to the INPX file, and specify the ZIP archive folder if needed. |
+| An online catalog | Select **OPDS catalog** and enter the feed URL. [OPDS catalogs](EN-OPDS) |
+
+Select **Preview source**, review the result, then choose **Connect**. If you are using the web interface from another computer, use a path on the machine running Foliowake.
+
+An INPX index lists books and the archives containing them. The catalog becomes available during indexing. Foliowake extracts the book from the ZIP when you open it. Use the bell icon to check **Background tasks**.
+
+In **Manage sources**, select a source and choose **Scan** to pick up changes. If you move a folder or a drive, use **Edit source**, enter the new path, and preview it before saving. Editing the existing source preserves its identifier and associated catalog records.
+
+## Find a book
+
+- Enter a title, author, or series in the library search box.
+- Narrow results by genre, language, format, or source. Check active filters if you get fewer results than expected.
+- Open **Authors & series** to browse more books by an author or volumes in a series.
+- Choose list or cover view. On narrow screens, find additional actions in the `⋯` menu.
+- Book details show its description, file information, and **Show excerpt** when text is available.
+
+![Searching for a book and opening its details in the web library](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/web-catalog.gif)
+
+## Series order, reading status, and metadata
+
+Open a book’s details and select **Series reading order**. Numbered volumes appear in reading order. Unnumbered editions are listed separately. Use the star to mark a favorite, or set a reading status or rating. Removing a book from **Reading** keeps your position and bookmarks.
+
+Foliowake generates a title-and-author cover for a book without artwork. The library owner can edit book details and extract metadata from the original files. To use suggestions from external catalogs, enable them in **Settings → Network & metadata**. Check the author, title, and edition before applying a suggestion. [Profile settings and data](EN-Backup)
