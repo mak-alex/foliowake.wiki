@@ -60,4 +60,6 @@ Tested with FB2, CBZ, and CBR exports. Polka 0.1.22 and `flib-py` imported title
 
 Open a book’s details and select **Series reading order**. Numbered volumes appear in reading order. Unnumbered editions are listed separately. Use the star to mark a favorite, or set a reading status or rating. Removing a book from **Reading** keeps your position and bookmarks.
 
+To find a comic issue, search for `#2` or include its series name, such as `Star Guard #2`. Builds with PR #136 support aliases for each book folder. Enter a pair like `Звёздная стража => Star Guard` with the catalog name on the right. On Synology, sign in as the owner over HTTPS and open **Manage sources**. Save the aliases, then select **Apply to filenames** to fill missing metadata for issues already in the catalog. [Comics and manga in the user guide](https://github.com/mak-alex/foliowake/blob/main/docs/USER_GUIDE.md#комиксы-и-манга)
+
 Foliowake generates a title-and-author cover for a book without artwork. The library owner can edit book details and extract metadata from the original files. To use suggestions from external catalogs, enable them in **Settings → Network & metadata**. Check the author, title, and edition before applying a suggestion. [Profile settings and data](EN-Backup)
