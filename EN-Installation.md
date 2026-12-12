@@ -64,6 +64,10 @@ If your portable build offers **Prepare package** under **Settings → Updates**
 
 Choose **Install and restart** when ready. Foliowake saves the profile and starts the new release. If the profile is inside the old installation, the new release is placed beside it and uses the same profile path. Use the launcher in the new folder for future starts.
 
+### Refresh the browser after a server update
+
+When an open tab detects a new server version, choose **Refresh interface**. The reader saves your place before the page reloads. Finish editing or close any open dialog first. The server owner can check for a release under **Settings → Updates** and use the method shown for their installation.
+
 ### Update a portable build from the terminal
 
 In TUI builds that offer **Ctrl+K → Проверить обновления Foliowake**, choose it to check for a stable release. On a supported portable installation, **Обновить** asks for confirmation, saves your reading position, and closes the TUI before installation.
