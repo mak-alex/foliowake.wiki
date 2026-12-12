@@ -1,5 +1,7 @@
 # Foliowake на практике
 
+[English](https://github.com/mak-alex/foliowake/wiki/EN-Home) · [Русский](https://github.com/mak-alex/foliowake/wiki/Home) · [Қазақша](https://github.com/mak-alex/foliowake/wiki/KK-Home)
+
 Foliowake помогает собрать домашнюю библиотеку, читать и слушать книги на компьютере, в браузере и на Android. Можно начать с демоколлекции, затем добавить свои файлы. Android работает самостоятельно и при желании подключается к домашней библиотеке.
 
 Руководство описывает [Foliowake 0.3.1](https://github.com/mak-alex/foliowake/releases/tag/v0.3.1). На снимках показаны демобиблиотека и примеры использования приложения.

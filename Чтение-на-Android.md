@@ -1,5 +1,7 @@
 # Android
 
+[English](https://github.com/mak-alex/foliowake/wiki/EN-Android) · [Русский](https://github.com/mak-alex/foliowake/wiki/%D0%A7%D1%82%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-Android) · [Қазақша](https://github.com/mak-alex/foliowake/wiki/KK-Android)
+
 Foliowake на Android можно использовать самостоятельно. Интернет нужен для OPDS, первой загрузки некоторых голосов и поиска обновлений на GitHub. Домашняя библиотека подключается отдельно.
 
 ![Библиотека Foliowake на Android со списком книг, фильтрами и поиском](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/android-library.webp)

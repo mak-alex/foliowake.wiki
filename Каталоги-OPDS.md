@@ -1,5 +1,7 @@
 # Каталоги OPDS
 
+[English](https://github.com/mak-alex/foliowake/wiki/EN-OPDS) · [Русский](https://github.com/mak-alex/foliowake/wiki/%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8-OPDS) · [Қазақша](https://github.com/mak-alex/foliowake/wiki/KK-OPDS)
+
 OPDS — формат сетевых каталогов книг. Каталог публикует описания и ссылки на доступные издания. В Foliowake можно открыть разделы каталога, искать книги и сохранять файлы из открытых лент OPDS 1.2.
 
 ## Открыть или подключить каталог
