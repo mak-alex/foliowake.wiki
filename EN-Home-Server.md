@@ -41,7 +41,9 @@ Builds from the current `main` branch can maintain `books.inpx` for ebooks and `
 
 Edit a book's details to correct its title, author, or issue number. Automatic updates pick up catalog changes. For a separate export, use `--format books` or `--format comics`. Keep any original INPX separate from generated files. [Separate INPX indexes](https://github.com/mak-alex/foliowake/issues/114)
 
-INPX contains metadata, including annotation text when available, and paths to original files. Covers and book contents stay in those files. In testing, INPX-Web 1.5.8 indexed all records and downloaded FB2, CBR and CBZ from ZIP archives, plus loose CBR and CBZ in a subfolder. Root-level comics appeared in search but could not be downloaded. The external catalog showed issue `2.5` as `2`. Foliowake preserved the issue number and paths on reimport. [INPX-Web 1.5.8](https://github.com/bookpauk/inpx-web/releases/tag/1.5.8)
+In the web app, open the HTTPS address, sign in as the owner, and choose **INPX indexes** for the file source. Enable automatic updates for the first publication. The same dialog shows the status and lets you download the last published copy of each index.
+
+INPX contains metadata, including annotation text when available, and paths to original files. Covers and book contents stay in those files. In testing, INPX-Web 1.5.8 indexed all records and downloaded FB2, CBR and CBZ from ZIP archives, plus loose CBR and CBZ in a subfolder. Root-level comics appeared in search. Downloads for those records failed. The external catalog showed issue `2.5` as `2`. Foliowake preserved the issue number and paths on reimport. [INPX-Web 1.5.8](https://github.com/bookpauk/inpx-web/releases/tag/1.5.8)
 
 ## If the phone cannot connect
 
