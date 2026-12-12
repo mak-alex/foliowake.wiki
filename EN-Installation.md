@@ -66,6 +66,8 @@ Choose **Install and restart** when ready. Foliowake saves the profile and start
 
 ### Update a portable build from the terminal
 
+In TUI builds that offer **Ctrl+K → Проверить обновления Foliowake**, choose it to check for a stable release. On a supported portable installation, **Обновить** asks for confirmation, saves your reading position, and closes the TUI before installation.
+
 On macOS and Linux builds with `--install`, you can run an update from the parent folder of the installation. Close Foliowake and specify your separate profile folder. To verify the build’s provenance, use GitHub CLI 2.102.0 or later with an active github.com sign-in.
 
 ```bash
