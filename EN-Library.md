@@ -31,6 +31,14 @@ An INPX index lists books and the archives containing them. The catalog becomes 
 
 In **Manage sources**, select a source and choose **Scan** to pick up changes. If you move a folder or a drive, use **Edit source**, enter the new path, and preview it before saving. Editing the existing source preserves its identifier and associated catalog records.
 
+## Book and comic indexes
+
+When the folder menu offers **INPX indexes**, open it and select **Enable automatic updates**. Foliowake keeps `books.inpx` for books and `comics.inpx` for CBR and CBZ. The indexes update after imports, sync, and metadata edits. The same panel shows the status and publication time. You can download the last completed files while a rebuild runs.
+
+Foliowake stores the indexes in its profile. The source folder needs read access. When importing into Foliowake, choose the original file root and preserve the paths relative to it. A description may be stored in the `ANNOTATION` field. Covers stay inside the original books and comics.
+
+Tested with FB2, CBZ, and CBR exports. Polka 0.1.22 and `flib-py` imported titles, authors, and formats. Polka resolved an issue at the top level of a ZIP. Standalone files at the root and nested paths inside a ZIP failed to open in Polka. Its reader cannot display CBR or CBZ. Both importers skip `ANNOTATION`, and `flib-py` reads basic index fields. [Polka 0.1.22](https://github.com/vestigiumincaligne/polka/releases/tag/v0.1.22) · [flib-py](https://github.com/dok2d/flib-py/blob/573ed3d7629086bf06b97fa35540c43fd5948142/inpx2sql.py#L58-L87)
+
 ## Find a book
 
 - Enter a title, author, or series in the library search box.
