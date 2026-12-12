@@ -39,6 +39,14 @@ For uploads to your home library, open the bell icon. It shows queued books, byt
 
 <img src="https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.4/docs/media/android-book-sync.png" alt="Android background tasks showing a book upload at 85%" width="360">
 
+### Send a book directly to Foliowake nearby
+
+In builds with nearby transfer, connect both devices to the same Wi-Fi network or a hotspot that allows its devices to communicate. You can send one saved book of up to 128 MiB at a time.
+
+1. On the sender, open the book menu and choose **Send to nearby Foliowake**. On the receiver, open the bell menu and choose **Receive nearby**.
+2. Show the QR code on either device and scan it on the other. If your BOOX has no camera, show the QR code on BOOX and scan it with your phone. You can also copy the invitation and paste it in the other app.
+3. The receiver checks the book and selects **Accept**. Both devices show transfer progress. The reader opens automatically after the file is verified. Create a new invitation to retry an interrupted transfer.
+
 ## Update the app
 
 1. Open **Settings → Server → Check for updates**. If an update is already available, the update button may appear in its place.
