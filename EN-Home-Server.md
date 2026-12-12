@@ -35,6 +35,12 @@ The `foliowake serve` command opens one profile and listens locally by default. 
 
 Use home-server access on a trusted local network. To restrict the desktop app to the current computer, stop the phone-access server in settings or launch with `--mobile-listen=`.
 
+## Maintain separate INPX indexes
+
+Builds from the current `main` branch can maintain `books.inpx` for ebooks and `comics.inpx` for CBR and CBZ. In the desktop app, select a folder under **Sources** and enable automatic INPX updates. On a server, set `maintain_inpx` for the file source. Foliowake writes both indexes under `indices` in its profile. The original folder only needs read access. [INPX setup and export](https://github.com/mak-alex/foliowake/blob/main/docs/USER_GUIDE.md#экспорт-индексов-книг-и-комиксов)
+
+Edit a book's details to correct its title, author, or issue number. Automatic updates pick up catalog changes. For a separate export, use `--format books` or `--format comics`. Keep any original INPX separate from generated files. [Separate INPX indexes](https://github.com/mak-alex/foliowake/issues/114)
+
 ## If the phone cannot connect
 
 Check that Foliowake is running, both devices are on the same network, and the server address is current. Guest Wi-Fi can block connections between devices. If the computer has several network interfaces, choose the address on the network your phone is using. Offline books remain available under **On this device**. [Help and FAQ](EN-Help#android-reports-that-the-server-is-unavailable)
