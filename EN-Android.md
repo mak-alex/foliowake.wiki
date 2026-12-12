@@ -26,6 +26,19 @@ Bookmarks, notes, shelves, and reading progress work offline. When the server be
 
 For offline listening, save chapter audio or download a compatible voice before you leave. [Offline narration](EN-Narration#prepare-audio-for-android)
 
+## Share a book without a home server
+
+1. In **On this device**, open the book’s **⋯** menu and choose **Share book**.
+2. Choose a messaging app or another available option in the Android share menu. Telegram and WhatsApp need internet access to deliver the file.
+3. If Bluetooth is missing for the book’s format, choose **Share as ZIP** instead. The ZIP contains the original book.
+4. On the receiving phone, tap the attachment and choose Foliowake under **Open with**. If the other app has a **Share** action instead, select Foliowake there. A single book opens after import, and an existing copy opens at its saved position.
+
+These actions are available from 0.3.4. If the book is stored only on the home server, download or open it while connected so you have a local copy to share later.
+
+For uploads to your home library, open the bell icon. It shows queued books, bytes sent and confirmation from the server. After a connection drop, the file stays on your phone and the upload can be retried.
+
+<img src="https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.4/docs/media/android-book-sync.png" alt="Android background tasks showing a book upload at 85%" width="360">
+
 ## Update the app
 
 1. Open **Settings → Server → Check for updates**. If an update is already available, the update button may appear in its place.
