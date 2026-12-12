@@ -12,7 +12,9 @@ The Android app works as a standalone library. Internet access is required for o
 2. Select **Choose files**, **Import from Downloads**, or **Find books in a folder**. The import screen also offers a scan of shared internal storage.
 3. Confirm your selection and wait for import to finish. Open **On this device** to find books you can read offline.
 
-The phone scanner looks for FB2, EPUB, MOBI, and ZIP. Foliowake skips duplicate files on a repeated import. Use the system file picker to select individual files. On newer Android versions, scanning **Downloads** or shared storage may require all-files access. You can revoke it in Android settings.
+The phone scanner looks for FB2, EPUB, MOBI, CBR, CBZ, and ZIP. Foliowake skips duplicate files on a repeated import. Use the system file picker to select individual files. On newer Android versions, scanning **Downloads** or shared storage may require all-files access. You can revoke it in Android settings.
+
+In 0.3.3 or later, choose **On this device** to filter downloaded books by genre, language, and format, even when the server is unavailable. An imported CBR appears in the device’s format filter right away. Applying a filter closes the panel and shows the results.
 
 ![Selecting EPUB and ZIP files on Android, then opening an imported book](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/android-import.gif)
 
@@ -30,6 +32,6 @@ For offline listening, save chapter audio or download a compatible voice before 
 2. Read the release notes, select **Update**, and wait for the download.
 3. Confirm installation in Android’s installer. If Android asks for permission, allow Foliowake to install the downloaded APK and retry.
 
-Version 0.3.1 checks your home server first, then looks for the latest public stable GitHub release if the server has no suitable build. GitHub update checks work without a GitHub account. The app offers a build newer than the installed version. An in-place update requires the same application ID and signing certificate. To move to 0.3.1 from a version without GitHub updates, use your home server or install the official APK manually. [Foliowake releases](https://github.com/mak-alex/foliowake/releases) · [Android app signing](https://developer.android.com/studio/publish/app-signing)
+Starting with version 0.3.1, Foliowake checks your home server first, then looks for the latest public stable GitHub release if the server has no suitable build. GitHub update checks work without a GitHub account. The app offers a build newer than the installed version. An in-place update requires the same application ID and signing certificate. To move to 0.3.1 from a version without GitHub updates, use your home server or install the official APK manually. [Foliowake releases](https://github.com/mak-alex/foliowake/releases/latest) · [Android app signing](https://developer.android.com/studio/publish/app-signing)
 
 If a download stops, check for updates again. If Android reports a signing problem, compare where the installed and downloaded APKs came from. Before uninstalling, make sure your important records have synced or been exported. [Update troubleshooting](EN-Help#android-does-not-offer-an-update)
