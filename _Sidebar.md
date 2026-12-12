@@ -19,3 +19,5 @@
 - [Помощь и частые вопросы](https://github.com/mak-alex/foliowake/wiki/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C-%D0%B8-%D1%87%D0%B0%D1%81%D1%82%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B)
 
 [Выпуски](https://github.com/mak-alex/foliowake/releases) · [Сообщить об ошибке](https://github.com/mak-alex/foliowake/issues)
+
+[Дорожная карта проекта](https://github.com/mak-alex/foliowake/issues/13)
