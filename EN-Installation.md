@@ -58,6 +58,12 @@ Download `SHA256SUMS` from the same release. From the download folder, run `shas
 
 To update the desktop app, close the old version, extract the new package, and open the same profile. If you used Foliowake under its former name LibreShelf, use your existing data folder. [Profile locations and backups](EN-Backup)
 
+### Update from the desktop app
+
+If your portable build offers **Prepare package** under **Settings → Updates**, use it to download and verify an available release. Provenance verification requires GitHub CLI 2.102.0 or later with an active sign-in on github.com.
+
+Choose **Install and restart** when ready. Foliowake saves the profile and starts the new release. If the profile is inside the old installation, the new release is placed beside it and uses the same profile path. Use the launcher in the new folder for future starts.
+
 ### Update a portable build from the terminal
 
 On macOS and Linux builds with `--install`, you can run an update from the parent folder of the installation. Close Foliowake and specify your separate profile folder. To verify the build’s provenance, use GitHub CLI 2.102.0 or later with an active github.com sign-in.
