@@ -57,3 +57,13 @@ The address `127.0.0.1` always refers to the device you are using. On a phone it
 Download `SHA256SUMS` from the same release. From the download folder, run `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux. If you downloaded only one archive, compare its SHA-256 checksum against the matching line. In PowerShell, use `Get-FileHash -Algorithm SHA256 .\archive-name.zip` to calculate it.
 
 To update the desktop app, close the old version, extract the new package, and open the same profile. If you used Foliowake under its former name LibreShelf, use your existing data folder. [Profile locations and backups](EN-Backup)
+
+### Update a portable build from the terminal
+
+On macOS and Linux builds with `--install`, you can run an update from the parent folder of the installation. Close Foliowake and specify your separate profile folder. To verify the build’s provenance, use GitHub CLI 2.102.0 or later with an active github.com sign-in.
+
+```bash
+./Foliowake/foliowake check-update --install --data "$HOME/FoliowakeData"
+```
+
+Replace `Foliowake` and `FoliowakeData` with your folder names. After verification, the updater switches the installation and prints the locations of the previous build and the profile snapshot. Keep your books, certificates, and scripts in folders outside the installation. [Update and verification details](https://github.com/mak-alex/foliowake/blob/main/docs/INSTALL.md)
