@@ -23,3 +23,9 @@ On Android, you can use OPDS through the internet when your home server is unava
 ## If the catalog will not open
 
 Check the direct feed address and network access from the device making the request. A connected home server handles some catalog requests. If you can see the description but the download fails, try another format from the same catalog or try again later. Books already saved stay in your library. [Network troubleshooting](EN-Help)
+
+## Publish your library
+
+In a build with OPDS publishing, sign in as the owner over HTTPS and open **Settings → OPDS catalog**. In the desktop application, open **Settings → Server**. Choose the local sources to share and select **Enable and issue password**.
+
+Add the copied catalog URL, the username `foliowake`, and the issued password to KOReader, Librera, or another OPDS reader. On another device, use an HTTPS address with a certificate that the reader trusts. Access is scoped to the selected sources in the shared library. Use **Revoke access** to disable the catalog.
