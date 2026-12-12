@@ -67,3 +67,13 @@ On macOS and Linux builds with `--install`, you can run an update from the paren
 ```
 
 Replace `Foliowake` and `FoliowakeData` with your folder names. After verification, the updater switches the installation and prints the locations of the previous build and the profile snapshot. Keep your books, certificates, and scripts in folders outside the installation. [Update and verification details](https://github.com/mak-alex/foliowake/blob/main/docs/INSTALL.md)
+
+#### On Windows
+
+For builds that support installation, close Foliowake and run the PowerShell command from the installation’s parent folder on a local NTFS drive. Choose a separate profile folder. Provenance verification also requires GitHub CLI 2.102.0 or later with an active sign-in.
+
+```powershell
+& ".\Foliowake\foliowake-cli.exe" check-update --install --data "$env:USERPROFILE\FoliowakeData"
+```
+
+The verified release appears beside the previous one. Start it with the same profile. To roll back, close the new release, move the current profile to a sibling folder, and copy the snapshot to the original profile path before launching the previous release. [Windows instructions](https://github.com/mak-alex/foliowake/blob/main/docs/INSTALL.md)
