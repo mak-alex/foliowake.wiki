@@ -46,6 +46,8 @@ foliowake export-inpx --data PROFILE --archive-root LIBRARY --format comics --ou
 
 Tested with FB2, CBZ, and CBR exports. Polka 0.1.22 and `flib-py` imported titles, authors, and formats. Polka resolved an issue at the top level of a ZIP. Standalone files at the root and nested paths inside a ZIP failed to open in Polka. Its reader cannot display CBR or CBZ. Both importers skip `ANNOTATION`, and `flib-py` reads basic index fields. [Polka 0.1.22](https://github.com/vestigiumincaligne/polka/releases/tag/v0.1.22) · [flib-py](https://github.com/dok2d/flib-py/blob/573ed3d7629086bf06b97fa35540c43fd5948142/inpx2sql.py#L58-L87)
 
+In a separate compatibility test, inpx-web indexed FB2, CBZ, and CBR. Its OPDS server returned the original comic files from a subfolder and from the top level of a ZIP. Standalone comics at the library root appeared in search, but their download returned HTTP 500. OPDS showed the embedded FB2 description and omitted descriptions from the comic index. The test covered search and file delivery. [inpx-web 1.5.8](https://github.com/bookpauk/inpx-web/releases/tag/1.5.8)
+
 ## Find a book
 
 In Android builds from `main`, search shows **On device** results first, followed by **On server** and **OPDS**. Exact matches rank above approximate matches within a group. You can search with the start of a word, and on-device results stay visible if the connection drops. [Search improvements](https://github.com/mak-alex/foliowake/issues/53)
