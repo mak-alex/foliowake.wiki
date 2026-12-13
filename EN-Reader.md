@@ -32,7 +32,11 @@ Select a book in **Library**, then choose **Start reading** or **Continue readin
 
 On desktop, install Poppler so Foliowake can run `pdfinfo`, `pdftoppm`, and `pdftotext`. On Ubuntu, install `poppler-utils`. With Homebrew, install `poppler`. If the commands are installed but Foliowake cannot find them, set the paths in **Settings → PDF tools** or run `foliowake doctor`.
 
-A scanned PDF opens as page images. You can turn pages, zoom in, and bookmark physical pages. Search and selection require a text layer. OCR and PDF outlines are outside the scope of 0.3.1. Which PDF features work on Android depends on the file and access to your home server.
+A scanned PDF opens as page images. You can turn pages, zoom in, and bookmark physical pages. Search and selection use an embedded or recognized text layer.
+
+In builds with OCR, install Tesseract on the computer or home server. Make `tesseract` available to the Foliowake process and install `rus` and `eng` for the languages you want. Open search in the reader and choose **Recognize scanned pages**. The panel shows progress. If you cancel, select the same languages to resume from the completed pages. [Project change](https://github.com/mak-alex/foliowake/pull/163)
+
+Search opens the original physical page and highlights the matching word. Foliowake stores recognized text separately from the PDF. Connected Android clients use the server’s layer for the same file version. Offline search uses embedded PDF text.
 
 ## Listen to a book
 
