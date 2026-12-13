@@ -48,6 +48,8 @@ Tested with FB2, CBZ, and CBR exports. Polka 0.1.22 and `flib-py` imported title
 
 In a separate compatibility test, inpx-web indexed FB2, CBZ, and CBR. Its OPDS server returned the original comic files from a subfolder and from the top level of a ZIP. Standalone comics at the library root appeared in search, but their download returned HTTP 500. OPDS showed the embedded FB2 description and omitted descriptions from the comic index. The test covered search and file delivery. [inpx-web 1.5.8](https://github.com/bookpauk/inpx-web/releases/tag/1.5.8)
 
+To make standalone files at the source root downloadable in inpx-web or Polka, export with `--archive-root` set to the parent of that source folder and set `--id` to the source ID. Set the library root to that same parent when importing. Both programs returned the original CBZ and CBR from the source root, a subfolder, and the top level of a ZIP with this layout.
+
 ## Find a book
 
 In Android builds from `main`, search shows **On device** results first, followed by **On server** and **OPDS**. Exact matches rank above approximate matches within a group. You can search with the start of a word, and on-device results stay visible if the connection drops. [Search improvements](https://github.com/mak-alex/foliowake/issues/53)
