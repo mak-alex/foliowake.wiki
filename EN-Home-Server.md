@@ -35,6 +35,12 @@ The `foliowake serve` command opens one profile and listens locally by default. 
 
 Use home-server access on a trusted local network. To restrict the desktop app to the current computer, stop the phone-access server in settings or launch with `--mobile-listen=`.
 
+## Install on Synology DSM
+
+Use the Foliowake `.spk` for DSM 7 on supported `v1000` models such as the DS1621+. Open **Package Center → Manual Install** and select the SPK. Enter the NAS's private IPv4 address and select the book folders. For a nested folder, enter its NAS path, for example `/volume3/Library/Books`. Grant the Foliowake system user read access to the selected folders and restart the package. The profile and incoming Android files use the package's persistent storage. [Synology package instructions](https://github.com/mak-alex/foliowake/blob/main/packaging/synology/README.md)
+
+Enable **HTTP web reader** in the wizard to let devices on your home subnet browse and read without signing in. Choose **Open** in Package Center or visit `http://NAS_IP:17410` with your NAS address. The browser saves its own reading position. For a device profile and sync, connect Android using **Settings → Server → Connect as a device** and `https://NAS_IP:17411`. [DSM browser verification](https://github.com/mak-alex/foliowake/issues/108)
+
 ## Maintain separate INPX indexes
 
 Builds from the current `main` branch can maintain `books.inpx` for ebooks and `comics.inpx` for CBR and CBZ. In the desktop app, select a folder under **Sources** and enable automatic INPX updates. On a server, set `maintain_inpx` for the file source. Foliowake writes both indexes under `indices` in its profile. The original folder only needs read access. [INPX setup and export](https://github.com/mak-alex/foliowake/blob/main/docs/USER_GUIDE.md#экспорт-индексов-книг-и-комиксов)
@@ -43,7 +49,7 @@ Edit a book's details to correct its title, author, or issue number. Automatic u
 
 In the web app, open the HTTPS address, sign in as the owner, and choose **INPX indexes** for the file source. Enable automatic updates for the first publication. The same dialog shows the status and lets you download the last published copy of each index.
 
-INPX contains metadata, including annotation text when available, and paths to original files. Covers and book contents stay in those files. In testing, INPX-Web 1.5.8 indexed all records and downloaded FB2, CBR and CBZ from ZIP archives, plus loose CBR and CBZ in a subfolder. Root-level comics appeared in search. Downloads for those records failed. The external catalog showed issue `2.5` as `2`. Foliowake preserved the issue number and paths on reimport. [INPX-Web 1.5.8](https://github.com/bookpauk/inpx-web/releases/tag/1.5.8)
+INPX contains metadata, including annotation text when available, and paths to original files. Covers and book contents stay in those files. In testing, INPX-Web 1.5.8 indexed all records and downloaded FB2, CBR and CBZ from ZIP archives, plus loose CBR and CBZ in a subfolder. Root-level comics appeared in search. Downloads for those records failed. The external catalog showed issue `2.5` as `2`. For an export that supports loose comics at the source root, see [Book and comic indexes](EN-Library#book-and-comic-indexes). Foliowake preserved the issue number and paths on reimport. [INPX-Web 1.5.8](https://github.com/bookpauk/inpx-web/releases/tag/1.5.8)
 
 ## If the phone cannot connect
 
