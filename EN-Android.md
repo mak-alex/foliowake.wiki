@@ -55,4 +55,6 @@ In builds with nearby transfer, connect both devices to the same Wi-Fi network o
 
 Starting with version 0.3.1, Foliowake checks your home server first, then looks for the latest public stable GitHub release if the server has no suitable build. GitHub update checks work without a GitHub account. The app offers a build newer than the installed version. An in-place update requires the same application ID and signing certificate. To move to 0.3.1 from a version without GitHub updates, use your home server or install the official APK manually. [Foliowake releases](https://github.com/mak-alex/foliowake/releases/latest) · [Android app signing](https://developer.android.com/studio/publish/app-signing)
 
+Version 0.3.4 may miss a published update when GitHub rate-limits requests. Connect to a home server that serves the new APK, or download the official APK and install it over your existing app. Starting with 0.3.5, the app checks the GitHub Releases page when the API rate limit is reached. [Official releases](https://github.com/mak-alex/foliowake/releases/latest)
+
 If a download stops, check for updates again. If Android reports a signing problem, compare where the installed and downloaded APKs came from. Before uninstalling, make sure your important records have synced or been exported. [Update troubleshooting](EN-Help#android-does-not-offer-an-update)
