@@ -16,17 +16,19 @@ Select a book in **Library**, then choose **Start reading** or **Continue readin
 
 ![Reading an EPUB offline on Android, jumping through the contents, and opening the full-screen reader](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/android-reader.gif)
 
-## Formats in 0.3.1
+## Formats in 0.3.5
 
 | Format | What you can use |
 | --- | --- |
 | FB2 and FB2.ZIP | Text, chapters, illustrations, footnotes, and the available table of contents. Connect a ZIP with many books as a source. |
 | EPUB 2 and 3 | Reflowable text, chapters, navigation, and embedded images. Set fonts and margins in the reader. |
-| MOBI, PRC, and AZW | Read the DRM-free Mobipocket content, including the MOBI part of a hybrid file. Standalone KF8/AZW3 and DRM-protected files require a different reader. |
+| MOBI, PRC, and AZW | Read DRM-free Mobipocket books. In a hybrid edition, the reader uses the KF8 section. |
+| AZW3 and KF8 | Read DRM-free Kindle books with reflowable text, chapters, illustrations, and internal links. |
 | TXT and TEXT | UTF-8, UTF-16 LE/BE, and Windows-1251. If characters look wrong, try another encoding in the reader or book details. |
 | PDF | Physical pages, zoom, rotation, and two-page view. Searching and selecting words require a text layer and the appropriate PDF tools. |
+| CBR and CBZ | Read comic pages with bookmarks, zoom, and saved progress. Choose either reading direction or continuous scrolling. |
 
-**ZIP and INPX** let you import books and connect collections. The reader opens supported books from those sources. Support for CBR and CBZ comic book archives was added after 0.3.1.
+**ZIP and INPX** let you import books and connect collections. The reader opens supported books from those sources.
 
 ## PDF and scanned pages
 
@@ -40,4 +42,4 @@ Search opens the original physical page and highlights the matching word. Foliow
 
 ## Listen to a book
 
-For an FB2, EPUB, MOBI, or TXT book, choose **Listen** in the reader. The screen follows the narration and highlights the current phrase. Pause to pick up the text from the same spot. [Set up narration and offline listening](EN-Narration)
+For an FB2, EPUB, MOBI, AZW3, or TXT book, choose **Listen** in the reader. The screen follows the narration and highlights the current phrase. Pause to pick up the text from the same spot. [Set up narration and offline listening](EN-Narration)

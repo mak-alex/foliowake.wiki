@@ -2,11 +2,23 @@
 
 [English](https://github.com/mak-alex/foliowake/wiki/EN-Home) · [Русский](https://github.com/mak-alex/foliowake/wiki/Home) · [Қазақша](https://github.com/mak-alex/foliowake/wiki/KK-Home)
 
-Foliowake помогает собрать домашнюю библиотеку, читать и слушать книги на компьютере, в браузере и на Android. Можно начать с демоколлекции, затем добавить свои файлы. Android работает самостоятельно и при желании подключается к домашней библиотеке.
+Foliowake собирает в одном каталоге ваши книги и комиксы. Читайте и слушайте на одном устройстве или открывайте домашнюю библиотеку в браузере и на Android.
 
-Руководство описывает [Foliowake 0.3.1](https://github.com/mak-alex/foliowake/releases/tag/v0.3.1). На снимках показаны демобиблиотека и примеры использования приложения.
+[Скачать Foliowake 0.3.5](https://github.com/mak-alex/foliowake/releases/tag/v0.3.5) · [Установка и контрольные суммы](https://github.com/mak-alex/foliowake/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA). На снимке показана демобиблиотека.
 
-![Библиотека Foliowake на macOS. Слева фильтры, в центре книги, справа карточка выбранной книги](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/desktop-library.webp)
+## Где будет ваша библиотека
+
+- **Компьютер и свои папки.** Запустите настольное приложение или локальную веб-читалку на macOS, Windows или Linux. Укажите папки с книгами, многокнижные ZIP или коллекцию ZIP + INPX. Файлы останутся в своих папках и архивах. [Установка на компьютер](https://github.com/mak-alex/foliowake/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA#%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80) · [Подключить папку или архив](https://github.com/mak-alex/foliowake/wiki/%D0%91%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B8%D1%81%D0%BA#%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%BF%D0%B0%D0%BF%D0%BA%D1%83-%D0%B8%D0%BB%D0%B8-%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D1%83%D1%8E-%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8E)
+- **Android для чтения без сети.** Импортируйте отдельные файлы или выберите папку на телефоне. Сохранённые книги открываются в разделе **На устройстве**. Закладки, заметки и полки тоже работают без сети. При желании подключите домашнюю библиотеку по HTTPS. Изменения синхронизируются в том же профиле, когда связь восстановится. [Импорт и чтение офлайн](https://github.com/mak-alex/foliowake/wiki/%D0%A7%D1%82%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-Android) · [Подключить домашнюю библиотеку](https://github.com/mak-alex/foliowake/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B9-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80#%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%82%D1%8C-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD)
+- **Домашняя библиотека на Synology.** На совместимом NAS с DSM 7 и платформой v1000 установите опубликованный пакет SPK через Центр пакетов. Подключите существующие папки. Архивы ZIP и соответствующий INPX можно хранить вместе на NAS. Для домашней сети доступно чтение в браузере по HTTP, для профилей и синхронизации используется HTTPS. [Установка на Synology](https://github.com/mak-alex/foliowake/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B9-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%B0-synology-dsm) · [Работа с ZIP и INPX](https://github.com/mak-alex/foliowake/wiki/%D0%91%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B8%D1%81%D0%BA#%D0%B8%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%D1%8B-%D0%BA%D0%BD%D0%B8%D0%B3-%D0%B8-%D0%BA%D0%BE%D0%BC%D0%B8%D0%BA%D1%81%D0%BE%D0%B2)
+
+## Читать, искать и слушать
+
+- Открывайте FB2, EPUB, MOBI и AZW3/KF8 без DRM, TXT и PDF. В комиксах CBR и CBZ можно выбрать направление чтения или непрерывную прокрутку. [Читалка и форматы](https://github.com/mak-alex/foliowake/wiki/%D0%A7%D0%B8%D1%82%D0%B0%D0%BB%D0%BA%D0%B0-%D0%B8-%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D1%8B)
+- Ищите по названию, автору или серии. Подключайте каталоги OPDS 1.2, просматривайте разделы и сохраняйте книги, если каталог предлагает загрузку. [Поиск в библиотеке](https://github.com/mak-alex/foliowake/wiki/%D0%91%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%B8%D1%81%D0%BA#%D0%BD%D0%B0%D0%B9%D1%82%D0%B8-%D0%BA%D0%BD%D0%B8%D0%B3%D1%83) · [Каталоги OPDS](https://github.com/mak-alex/foliowake/wiki/%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8-OPDS)
+- Слушайте книги в поддерживаемых текстовых форматах. Читалка подсвечивает текущую фразу и позволяет продолжить чтение с того же места. В совместимых сборках Android ARM64 можно заранее загрузить голос для офлайн-озвучки. [Озвучка и офлайн-голоса](https://github.com/mak-alex/foliowake/wiki/%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0-%D0%BA%D0%BD%D0%B8%D0%B3)
+
+![Библиотека Foliowake на macOS. Слева фильтры, в центре книги, справа карточка выбранной книги](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.5/docs/media/desktop-library.webp)
 
 ## С чего начать
 
@@ -25,7 +37,7 @@ Foliowake помогает собрать домашнюю библиотеку,
 
 Пользовательские файлы хранятся на вашем устройстве или на выбранном домашнем сервере. Для каталога OPDS, интернет-обновлений Android и первой загрузки голосовых моделей нужен доступ в интернет.
 
-[Скачать Foliowake](https://github.com/mak-alex/foliowake/releases/latest) · [Что нового](https://github.com/mak-alex/foliowake/blob/v0.3.1/CHANGELOG.md)
+[Скачать Foliowake](https://github.com/mak-alex/foliowake/releases/latest) · [Что нового](https://github.com/mak-alex/foliowake/blob/v0.3.5/CHANGELOG.md)
 
 ## Развитие проекта
 
