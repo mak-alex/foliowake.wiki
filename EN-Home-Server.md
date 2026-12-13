@@ -37,13 +37,15 @@ Use home-server access on a trusted local network. To restrict the desktop app t
 
 ## Install on Synology DSM
 
-Use the Foliowake `.spk` for DSM 7 on supported `v1000` models such as the DS1621+. Open **Package Center → Manual Install** and select the SPK. Enter the NAS's private IPv4 address and select the book folders. For a nested folder, enter its NAS path, for example `/volume3/Library/Books`. Grant the Foliowake system user read access to the selected folders and restart the package. The profile and incoming Android files use the package's persistent storage. [Synology package instructions](https://github.com/mak-alex/foliowake/blob/main/packaging/synology/README.md)
+Download the stable package ending in `dsm7-v1000.spk` for DSM 7 on supported models such as the DS1621+. Open **Package Center → Manual Install** and select the SPK. Enter the NAS's private IPv4 address and select the book folders. For a nested folder, enter its NAS path, for example `/volume3/Library/Books`. Grant the Foliowake system user read access to the selected folders and restart the package. The profile and incoming Android files use the package's persistent storage. [Download the release](https://github.com/mak-alex/foliowake/releases/latest) · [Synology package instructions](https://github.com/mak-alex/foliowake/blob/main/packaging/synology/README.md)
 
 Enable **HTTP web reader** in the wizard to let devices on your home subnet browse and read without signing in. Choose **Open** in Package Center or visit `http://NAS_IP:17410` with your NAS address. The browser saves its own reading position. For a device profile and sync, connect Android using **Settings → Server → Connect as a device** and `https://NAS_IP:17411`. [DSM browser verification](https://github.com/mak-alex/foliowake/issues/108)
 
+When upgrading through Package Center, leave the folder fields empty to keep existing sources and choose **Сохранить настройку** (Keep current settings) to retain the HTTP-reader setting.
+
 ## Maintain separate INPX indexes
 
-Builds from the current `main` branch can maintain `books.inpx` for ebooks and `comics.inpx` for CBR and CBZ. In the desktop app, select a folder under **Sources** and enable automatic INPX updates. On a server, set `maintain_inpx` for the file source. Foliowake writes both indexes under `indices` in its profile. The original folder only needs read access. [INPX setup and export](https://github.com/mak-alex/foliowake/blob/main/docs/USER_GUIDE.md#экспорт-индексов-книг-и-комиксов)
+Foliowake 0.3.5 can maintain `books.inpx` for ebooks and `comics.inpx` for CBR and CBZ. In the desktop app, select a folder under **Sources** and enable automatic INPX updates. On a server, set `maintain_inpx` for the file source. Foliowake writes both indexes under `indices` in its profile. The original folder only needs read access. [INPX setup and export](https://github.com/mak-alex/foliowake/blob/main/docs/USER_GUIDE.md#экспорт-индексов-книг-и-комиксов)
 
 Edit a book's details to correct its title, author, or issue number. Automatic updates pick up catalog changes. For a separate export, use `--format books` or `--format comics`. Keep any original INPX separate from generated files. [Separate INPX indexes](https://github.com/mak-alex/foliowake/issues/114)
 

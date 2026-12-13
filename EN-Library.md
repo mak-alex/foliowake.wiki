@@ -52,7 +52,7 @@ To make standalone files at the source root downloadable in inpx-web or Polka, e
 
 ## Find a book
 
-In Android builds from `main`, search shows **On device** results first, followed by **On server** and **OPDS**. Exact matches rank above approximate matches within a group. You can search with the start of a word, and on-device results stay visible if the connection drops. [Search improvements](https://github.com/mak-alex/foliowake/issues/53)
+In Foliowake 0.3.5 for Android, search shows **On device** results first, followed by **On server** and **OPDS**. Exact matches rank above approximate matches within a group. You can search with the start of a word, and on-device results stay visible if the connection drops. [Search improvements](https://github.com/mak-alex/foliowake/issues/53)
 
 - Enter a title, author, or series in the library search box.
 - Narrow results by genre, language, format, or source. Check active filters if you get fewer results than expected.
