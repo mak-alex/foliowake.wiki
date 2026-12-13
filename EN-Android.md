@@ -18,6 +18,12 @@ In 0.3.3 or later, choose **On this device** to filter downloaded books by genre
 
 ![Selecting EPUB and ZIP files on Android, then opening an imported book](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/android-import.gif)
 
+## Connect to a different home library
+
+Connect your phone to the same Wi-Fi network. Open **Settings → Server → Manage connection** or **Connect a server**. Choose device mode, enter the full HTTPS address, and select **Connect device**. The Synology package uses HTTPS port `17411` by default.
+
+Use **Change server address** when moving the same library together with its key and profiles. When you connect to another library, the previous profile’s saved files, progress, and sync queue remain available when you reconnect to that profile. Keep the previous connection details before switching.
+
 ## Take books on a trip
 
 Connect to your home server and open the books you want on your phone ahead of time. Foliowake saves supported books when you open them and may preload some titles from **Reading**. Check **On this device** and try opening the book in airplane mode. Use that check to confirm the file has been saved.
