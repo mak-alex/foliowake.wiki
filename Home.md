@@ -30,6 +30,7 @@ Foliowake собирает в одном каталоге ваши книги и
 | Настроить чтение, открыть скан PDF или поставить закладку | [Читалка и форматы](https://github.com/mak-alex/foliowake/wiki/%D0%A7%D0%B8%D1%82%D0%B0%D0%BB%D0%BA%D0%B0-%D0%B8-%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D1%8B) |
 | Включить голос или подготовить озвучку для поездки | [Озвучка](https://github.com/mak-alex/foliowake/wiki/%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0-%D0%BA%D0%BD%D0%B8%D0%B3) |
 | Разложить книги по полкам и выгрузить заметки | [Коллекции и заметки](https://github.com/mak-alex/foliowake/wiki/%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%B8-%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8) |
+| Собрать конспект, разметить PDF и повторить материал по карточкам | [Работа и учёба](https://github.com/mak-alex/foliowake/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D0%B8-%D1%83%D1%87%D1%91%D0%B1%D0%B0) |
 | Читать без интернета, синхронизировать телефон или обновить APK | [Android](https://github.com/mak-alex/foliowake/wiki/%D0%A7%D1%82%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-Android) |
 | Подключить телефон или добавить семейный профиль | [Домашний сервер](https://github.com/mak-alex/foliowake/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B9-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80) |
 | Перенести библиотеку, сделать копию или работать в терминале | [Резервные копии и терминал](https://github.com/mak-alex/foliowake/wiki/%D0%A0%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BA%D0%BE%D0%BF%D0%B8%D0%B8-%D0%B8-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB) |

@@ -30,6 +30,7 @@ Foliowake organizes the ebooks and comics you already have. Read and listen on o
 | Adjust the reader, open a scanned PDF, or add a bookmark | [Reader and formats](EN-Reader) |
 | Turn on narration or prepare audio for a trip | [Book narration](EN-Narration) |
 | Organize books on shelves and export my notes | [Collections and notes](EN-Collections) |
+| Build a study note, mark a PDF, and review with cards | [Study with Foliowake](EN-Study-workflows) |
 | Read offline, sync my phone, or update the APK | [Android](EN-Android) |
 | Connect a phone or add a family profile | [Home server](EN-Home-Server) |
 | Back up a library, move it, or use the terminal | [Backups and terminal](EN-Backup) |
