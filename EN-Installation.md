@@ -18,6 +18,10 @@ Open the [latest release](https://github.com/mak-alex/foliowake/releases/latest)
 
 The Mac package requires Apple Silicon. On Windows, check **Settings → System → About → System type**. On Linux, `uname -m` typically returns `x86_64` for amd64, `aarch64` for ARM64, and `armv7l` for ARMv7.
 
+## Interface language
+
+In Settings, search for **Interface language**. Select English, Русский, Қазақша, or System language. The choice persists in your profile and works offline. The original book text and metadata are preserved. Use the library language filter separately.
+
 ## Desktop
 
 1. Extract the entire ZIP archive into a folder.

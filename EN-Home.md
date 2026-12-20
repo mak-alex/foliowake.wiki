@@ -6,6 +6,8 @@ Foliowake organizes the ebooks and comics you already have. Read and listen on o
 
 [Get Foliowake 0.3.8](https://github.com/mak-alex/foliowake/releases/tag/v0.3.8) · [Installation and checksums](EN-Installation). The screenshot shows the 0.3.5 sample library.
 
+Choose English, Русский, Қазақша, or your system language in [Settings](EN-Installation#interface-language).
+
 ## Choose your setup
 
 - **Keep your library on your computer.** Run the desktop app or the local web reader on macOS, Windows, or Linux. Point Foliowake at your existing book folders, ZIP archives, or ZIP + INPX collections. Book files stay in their original locations. [Desktop setup](EN-Installation#desktop) · [Connect a folder or an archive](EN-Library#connect-a-folder-or-a-large-collection)
