@@ -6,6 +6,12 @@ The top bar opens the main sections. The Foliowake icon opens **Navigation and f
 
 ![The browser library with its filter panel, search field, and book details](https://raw.githubusercontent.com/mak-alex/foliowake/v0.3.1/docs/media/library-web.webp)
 
+## Customize widgets
+
+The current `main` branch after 0.3.7 adds **Customize widgets** to Home and the library toolbar. On narrow screens, choose it from **Catalog actions**. Keep the Home sections and library selections you use. You can hide all of them and restore them later. Preferences are stored per profile, including separate connected Android profiles.
+
+Uncheck **New in OPDS** to stop automatically fetching external catalog releases. You can still open the catalog from Sources. An expired external catalog certificate displays an explanation and a retry action. Local reading and the home server remain available.
+
 ## Add a few books
 
 1. Open the **Library** actions and select **Import files**.
