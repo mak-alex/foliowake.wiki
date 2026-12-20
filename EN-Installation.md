@@ -57,6 +57,8 @@ The address `127.0.0.1` always refers to the device you are using. On a phone it
 
 Open **Package Center → Manual Install** and select the SPK. Use the same steps to update with a newer SPK. The home-server guide covers connecting your existing book folder and opening the reader in a browser. [Home server on Synology](EN-Home-Server)
 
+The 0.3.7 SPK also includes the manual Shtorm voice installer. [Server voice setup](EN-Home-Server#install-server-voices)
+
 ## Verify a download and update
 
 Download `SHA256SUMS` from the same release. From the download folder, run `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux. If you downloaded only one archive, compare its SHA-256 checksum against the matching line. In PowerShell, use `Get-FileHash -Algorithm SHA256 .\archive-name.zip` to calculate it.

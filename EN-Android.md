@@ -30,7 +30,7 @@ Connect to your home server and open the books you want on your phone ahead of t
 
 Bookmarks, notes, shelves, and reading progress work offline. When the server becomes reachable, the app syncs pending changes and uploads supported imports. If the same item changed on two devices, go to **Settings → Server → Compare changes**, then choose which version to keep. Device profiles and personal accounts can have different shelves and progress. [Home-server profiles](EN-Home-Server)
 
-For offline listening, save chapter audio or download a compatible voice before you leave. [Offline narration](EN-Narration#prepare-audio-for-android)
+For offline listening, save chapter audio or download a compatible voice before you leave. Starting in 0.3.7, a Phonon-enabled ARM64 build can use an installed Shtorm voice for a saved book even when connected to a home server that has no compatible voice. [Offline narration](EN-Narration#prepare-audio-for-android)
 
 ## Share a book without a home server
 

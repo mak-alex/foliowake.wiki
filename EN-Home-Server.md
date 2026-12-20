@@ -43,6 +43,10 @@ Enable **HTTP web reader** in the wizard to let devices on your home subnet brow
 
 When upgrading through Package Center, leave the folder fields empty to keep existing sources and choose **Сохранить настройку** (Keep current settings) to retain the HTTP-reader setting.
 
+### Install server voices
+
+The 0.3.7 SPK includes a manual installer for Shtorm Slow Q8 and Fast Q8. Prepare a supported Python 3.9 or later with `venv` on the NAS. Downloading the models and Phonon runtime requires internet access. From a DSM administrative session, run the installer as the internal Foliowake package user. It verifies model checksums and trial synthesis before publishing each voice to clients over HTTPS. Check dependency compatibility and synthesis speed on your particular NAS. Back up the model directory together with the profile separately from the SPK upgrade archive. [Manual installation command](https://github.com/mak-alex/foliowake/blob/v0.3.7/packaging/synology/README.md#озвучка-на-сервере)
+
 ## Maintain separate INPX indexes
 
 Foliowake 0.3.5 can maintain `books.inpx` for ebooks and `comics.inpx` for CBR and CBZ. In the desktop app, select a folder under **Sources** and enable automatic INPX updates. On a server, set `maintain_inpx` for the file source. Foliowake writes both indexes under `indices` in its profile. The original folder only needs read access. [INPX setup and export](https://github.com/mak-alex/foliowake/blob/main/docs/USER_GUIDE.md#экспорт-индексов-книг-и-комиксов)

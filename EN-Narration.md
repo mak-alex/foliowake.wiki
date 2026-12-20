@@ -19,7 +19,7 @@ Replace the quoted path with your own. On Windows, use `py -3.12` if you have Py
 ## Prepare audio for Android
 
 1. **Save narration for a chapter.** Connect to a home server with a voice installed and open the book. Use the bell icon to open **Background tasks**, select **Save chapter narration**, and wait for it to finish. With the book and its audio saved, that chapter plays offline.
-2. **Download a voice to your phone.** In a Phonon-enabled ARM64 build, open **Background tasks → Offline voices**. Download **Shtorm Slow Q8** or **Shtorm Fast Q8**. Away from your home server, the app can use the installed model for a book under **On this device**.
+2. **Download a voice to your phone.** In a Phonon-enabled ARM64 build, open **Background tasks → Offline voices**. Download **Shtorm Slow Q8** or **Shtorm Fast Q8**. The app can use the installed model for a book under **On this device** when your home server is unavailable. Starting in 0.3.7, this also works while connected to a server with no compatible voice.
 
 Before a trip, open the saved book and try listening to the chapter you want. Voice models use storage space, and preparing the first passage can take time.
 
