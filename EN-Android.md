@@ -47,10 +47,10 @@ For uploads to your home library, open the bell icon. It shows queued books, byt
 
 ### Send a book directly to Foliowake nearby
 
-In builds with nearby transfer, connect both devices to the same Wi-Fi network or a hotspot that allows its devices to communicate. You can send one saved book of up to 128 MiB at a time.
+Connect both devices to the same Wi-Fi network or a hotspot that allows its devices to communicate. Internet access and a home server are unnecessary. You can send one saved book of up to 128 MiB at a time.
 
 1. On the sender, open the book menu and choose **Send to nearby Foliowake**. On the receiver, open the bell menu and choose **Receive nearby**.
-2. Show the QR code on either device and scan it on the other. If your BOOX has no camera, show the QR code on BOOX and scan it with your phone. You can also copy the invitation and paste it in the other app.
+2. Show the QR code on either device and scan it on the other. Starting in 0.3.8, a system QR scanner can open the invitation in Foliowake if it passes the `foliowake://transfer` link to Android as an `ACTION_VIEW` intent. If the scanner opens a web search or does not offer Foliowake, use **Scan QR code** in **Receive nearby** or **Send to nearby Foliowake** instead. If your BOOX has no camera, show the code on BOOX and scan it with your phone. You can also copy the invitation and paste it in the other app.
 3. The receiver checks the book and selects **Accept**. Both devices show transfer progress. The reader opens automatically after the file is verified. Create a new invitation to retry an interrupted transfer.
 
 ## Update the app
