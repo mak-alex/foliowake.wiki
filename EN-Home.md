@@ -4,7 +4,7 @@
 
 Foliowake organizes the ebooks and comics you already have. Read and listen on one device, or open your home library in a browser or on Android.
 
-[Get Foliowake 0.3.5](https://github.com/mak-alex/foliowake/releases/tag/v0.3.5) · [Installation and checksums](EN-Installation). The screenshot shows the sample library.
+[Get Foliowake 0.3.8](https://github.com/mak-alex/foliowake/releases/tag/v0.3.8) · [Installation and checksums](EN-Installation). The screenshot shows the 0.3.5 sample library.
 
 ## Choose your setup
 
@@ -38,7 +38,7 @@ Foliowake organizes the ebooks and comics you already have. Read and listen on o
 
 Your files live on your device or on the home server you choose. An internet connection is required to browse online OPDS catalogs, check GitHub for Android updates, or download a voice model for the first time.
 
-[Download Foliowake](https://github.com/mak-alex/foliowake/releases/latest) · [Release notes in Russian](https://github.com/mak-alex/foliowake/blob/v0.3.5/CHANGELOG.md)
+[Download Foliowake](https://github.com/mak-alex/foliowake/releases/latest) · [Release notes in Russian](https://github.com/mak-alex/foliowake/blob/v0.3.8/CHANGELOG.md)
 
 ## Contributing
 

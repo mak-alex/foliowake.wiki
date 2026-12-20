@@ -4,7 +4,7 @@
 
 Foliowake собирает в одном каталоге ваши книги и комиксы. Читайте и слушайте на одном устройстве или открывайте домашнюю библиотеку в браузере и на Android.
 
-[Скачать Foliowake 0.3.5](https://github.com/mak-alex/foliowake/releases/tag/v0.3.5) · [Установка и контрольные суммы](https://github.com/mak-alex/foliowake/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA). На снимке показана демобиблиотека.
+[Скачать Foliowake 0.3.8](https://github.com/mak-alex/foliowake/releases/tag/v0.3.8) · [Установка и контрольные суммы](https://github.com/mak-alex/foliowake/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA). На снимке показана демобиблиотека версии 0.3.5.
 
 ## Где будет ваша библиотека
 
@@ -38,7 +38,7 @@ Foliowake собирает в одном каталоге ваши книги и
 
 Пользовательские файлы хранятся на вашем устройстве или на выбранном домашнем сервере. Для каталога OPDS, интернет-обновлений Android и первой загрузки голосовых моделей нужен доступ в интернет.
 
-[Скачать Foliowake](https://github.com/mak-alex/foliowake/releases/latest) · [Что нового](https://github.com/mak-alex/foliowake/blob/v0.3.5/CHANGELOG.md)
+[Скачать Foliowake](https://github.com/mak-alex/foliowake/releases/latest) · [Что нового](https://github.com/mak-alex/foliowake/blob/v0.3.8/CHANGELOG.md)
 
 ## Развитие проекта
 

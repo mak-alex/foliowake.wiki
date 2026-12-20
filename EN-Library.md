@@ -8,7 +8,7 @@ The top bar opens the main sections. The Foliowake icon opens **Navigation and f
 
 ## Customize widgets
 
-The current `main` branch after 0.3.7 adds **Customize widgets** to Home and the library toolbar. On narrow screens, choose it from **Catalog actions**. Keep the Home sections and library selections you use. You can hide all of them and restore them later. Preferences are stored per profile, including separate connected Android profiles.
+Starting in Foliowake 0.3.8, open **Customize widgets** on Home or in the library toolbar. On narrow screens, choose it from **Catalog actions**. Select the Home sections and library recommendations that you want to see, then choose **Save**. You can hide all widgets and enable them again later using the same dialog. Preferences are stored per profile, including separate connected Android profiles. When first opening a separate Android profile, the existing app preferences are used as its initial settings.
 
 Uncheck **New in OPDS** to stop automatically fetching external catalog releases. You can still open the catalog from Sources. An expired external catalog certificate displays an explanation and a retry action. Local reading and the home server remain available.
 
@@ -58,7 +58,7 @@ To make standalone files at the source root downloadable in inpx-web or Polka, e
 
 ## Find a book
 
-In Foliowake 0.3.5 for Android, search shows **On device** results first, followed by **On server** and **OPDS**. Exact matches rank above approximate matches within a group. You can search with the start of a word, and on-device results stay visible if the connection drops. [Search improvements](https://github.com/mak-alex/foliowake/issues/53)
+Starting with Foliowake 0.3.5 for Android, search shows **On this device** results first, followed by **On the server** and **OPDS**. Exact matches rank above approximate matches within a group. You can search with the start of a word, and on-device results stay visible if the connection drops. [Search improvements](https://github.com/mak-alex/foliowake/issues/53)
 
 - Enter a title, author, or series in the library search box.
 - Narrow results by genre, language, format, or source. Check active filters if you get fewer results than expected.
